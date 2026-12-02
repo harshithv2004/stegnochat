@@ -1,4 +1,13 @@
-*.json
-*.db
-static/uploads/
 __pycache__/
+*.py[cod]
+*$py.class
+*.db
+*.sqlite
+*.sqlite3
+.env
+.venv/
+venv/
+instance/
+static/uploads/*
+!static/uploads/.gitkeep
+.DS_Store
